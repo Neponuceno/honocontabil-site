@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hono Contábil","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Sistema financeiro para escritórios de contabilidade: honorários, contas a pagar e a receber, fluxo de caixa, DRE, balancete, emissão de NFS-e e cálculo de impostos.","offers":[{"@type":"Offer","name":"Essencial","price":"49.90","priceCurrency":"BRL"},{"@type":"Offer","name":"Com emissão de NFS-e","price":"69.90","priceCurrency":"BRL"}],"publisher":{"@type":"Organization","name":"Soluções Contábeis Ltda.","taxID":"19.166.984/0001-03"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hono Contábil","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Sistema financeiro para escritórios de contabilidade: honorários, contas a pagar e a receber, fluxo de caixa, DRE, balancete, emissão de NFS-e e cálculo de impostos.","offers":[{"@type":"Offer","name":"Até 50 clientes","price":"69.90","priceCurrency":"BRL"},{"@type":"Offer","name":"De 51 a 100 clientes","price":"99.90","priceCurrency":"BRL"},{"@type":"Offer","name":"De 101 a 150 clientes","price":"129.90","priceCurrency":"BRL"}],"publisher":{"@type":"Organization","name":"Soluções Contábeis Ltda.","taxID":"19.166.984/0001-03"}}
 </script>
 </head>
 <body>
@@ -79,7 +79,7 @@
   <ul class="fatos">
     <li>Pix, boleto e cartão para pagar a assinatura</li>
     <li>Importa o extrato do banco em OFX</li>
-    <li>Usuários e clientes ilimitados</li>
+    <li>Usuários ilimitados e NFS-e inclusa</li>
     <li>Banco de dados separado para cada escritório</li>
   </ul>
 </section>
@@ -254,41 +254,50 @@
 <section class="sec" id="planos">
   <div class="sec-in">
     <header class="sec-cab">
-      <h2>Dois planos, sem fidelidade.</h2>
-      <p>Usuários e clientes ilimitados nos dois. Durante o teste de 7 dias, todas as telas ficam liberadas para você conhecer. Pague por Pix, boleto ou cartão e cancele quando quiser, direto no sistema.</p>
+      <h2>Uma assinatura completa, quatro faixas de preço.</h2>
+      <p>O valor acompanha o tamanho do escritório, pela quantidade de clientes cadastrados. Todos os recursos, usuários ilimitados e a emissão de NFS-e estão inclusos em qualquer faixa. Teste 7 dias com tudo liberado, pague por Pix, boleto ou cartão e cancele quando quiser, direto no sistema.</p>
     </header>
 
-    <div class="planos">
-      <article class="plano plano-a">
-        <h3>Essencial</h3>
-        <p class="preco"><span class="preco-rs">R$</span><span class="preco-v">49,90</span><span class="preco-mes">por mês</span></p>
-        <p class="plano-desc">Todo o financeiro do escritório.</p>
-        <ul class="plano-lista">
-          <li>Contratos, contas a receber e a pagar</li>
-          <li>Recibos em PDF</li>
-          <li>Fluxo de caixa, DRE e painel inteligente</li>
-          <li>Balancete e plano de contas</li>
-          <li>Importação de extrato OFX</li>
-          <li>Usuários com níveis de acesso</li>
-        </ul>
-        <a class="btn btn-pri btn-gg" data-app="/#/cadastro" href="https://app.honocontabil.com.br/#/cadastro">Testar 7 dias grátis</a>
-      </article>
-
-      <article class="plano plano-b">
-        <p class="faixa-bf">Black Friday: 3 meses por R$ 49,90 · válido até 30/11</p>
-        <h3>Sistema completo <span class="selo selo-ok">Com NFS-e</span></h3>
+    <div class="faixas">
+      <article class="plano faixa">
+        <p class="faixa-nome">Até 50 clientes</p>
         <p class="preco"><span class="preco-rs">R$</span><span class="preco-v">69,90</span><span class="preco-mes">por mês</span></p>
-        <p class="plano-desc">Tudo do Essencial e a emissão de notas fiscais de serviço dentro do sistema.</p>
-        <ul class="plano-lista">
-          <li>Tudo do plano Essencial</li>
-          <li>Emissão de NFS-e Nacional, direto no sistema</li>
-          <li>XML e PDF das notas emitidas</li>
-          <li>Notas fiscais: emitidas e a emitir</li>
-          <li>Impostos: Simples Nacional estimado mês a mês</li>
-          <li>Tabelas: Simples, INSS, IR e salário mínimo</li>
-        </ul>
-        <a class="btn btn-claro btn-gg" data-app="/#/cadastro" href="https://app.honocontabil.com.br/#/cadastro">Testar 7 dias grátis</a>
+        <p class="plano-desc">Para quem está começando ou tem uma carteira enxuta.</p>
       </article>
+      <article class="plano faixa">
+        <p class="faixa-nome">De 51 a 100 clientes</p>
+        <p class="preco"><span class="preco-rs">R$</span><span class="preco-v">99,90</span><span class="preco-mes">por mês</span></p>
+        <p class="plano-desc">Carteira em crescimento, com a mesma estrutura completa.</p>
+      </article>
+      <article class="plano faixa">
+        <p class="faixa-nome">De 101 a 150 clientes</p>
+        <p class="preco"><span class="preco-rs">R$</span><span class="preco-v">129,90</span><span class="preco-mes">por mês</span></p>
+        <p class="plano-desc">Escritórios com carteira grande e vários usuários.</p>
+      </article>
+      <article class="plano faixa plano-b">
+        <p class="faixa-nome">Acima de 150 clientes</p>
+        <p class="preco"><span class="preco-v preco-neg">A negociar</span></p>
+        <p class="plano-desc">Fazemos uma proposta de acordo com o tamanho do seu escritório.</p>
+        <a class="btn btn-claro" data-wa href="https://wa.me/5599982850044?text=Ol%C3%A1!%20Meu%20escrit%C3%B3rio%20tem%20mais%20de%20150%20clientes%20e%20quero%20uma%20proposta%20do%20Hono%20Cont%C3%A1bil." target="_blank" rel="noopener">Pedir proposta</a>
+      </article>
+    </div>
+
+    <div class="faixas-inclui">
+      <h3>Em todas as faixas</h3>
+      <ul class="plano-lista plano-lista-2">
+        <li>Contratos, contas a receber e a pagar</li>
+        <li>Recibos em PDF</li>
+        <li>Fluxo de caixa, DRE e painel inteligente</li>
+        <li>Balancete e plano de contas</li>
+        <li>Importação de extrato OFX</li>
+        <li>Usuários ilimitados, com níveis de acesso</li>
+        <li>Emissão de NFS-e Nacional, direto no sistema</li>
+        <li>XML e PDF das notas emitidas</li>
+        <li>Impostos: Simples Nacional estimado mês a mês</li>
+        <li>Tabelas: Simples, INSS, IR e salário mínimo</li>
+      </ul>
+      <p class="plano-aviso">Contam todos os clientes do cadastro, ativos ou arquivados. Se o seu escritório passar do limite da faixa, o sistema não trava: avisamos você, mostramos a nova faixa e só passamos a cobrar o novo valor depois do seu aceite. Quem assinar em dezembro de 2026 paga R$&nbsp;69,90 por mês e mantém esse valor. A tabela vale para assinaturas a partir de 1º de janeiro de 2027.</p>
+      <a class="btn btn-pri btn-gg" data-app="/#/cadastro" href="https://app.honocontabil.com.br/#/cadastro">Testar 7 dias grátis</a>
     </div>
   </div>
 </section>
@@ -301,12 +310,13 @@
       <p>Não achou a sua? <a data-wa href="https://wa.me/5599982850044?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Hono%20Cont%C3%A1bil." target="_blank" rel="noopener">Pergunte no WhatsApp</a>.</p>
     </header>
     <div class="faq">
-      <details><summary>Como funciona o teste grátis?</summary><p>Você cria a conta com o CNPJ do escritório e usa o sistema completo por 7 dias. Não pedimos cartão de crédito. Para continuar depois, é só assinar um dos planos. Durante o teste, todas as telas ficam liberadas.</p></details>
+      <details><summary>Como funciona o teste grátis?</summary><p>Você cria a conta com o CNPJ do escritório e usa o sistema completo por 7 dias. Não pedimos cartão de crédito. Para continuar depois, é só assinar. Durante o teste, todas as telas ficam liberadas.</p></details>
       <details><summary>O que acontece se eu não assinar depois do teste?</summary><p>O acesso passa a ser somente consulta por alguns dias e depois é bloqueado. Seus dados não são apagados automaticamente, e você volta a usar quando assinar.</p></details>
-      <details><summary>Quantos usuários e clientes posso cadastrar?</summary><p>Quantos precisar. Não há limite de usuários nem de clientes em nenhum dos planos.</p></details>
+      <details><summary>Como funcionam as faixas de preço?</summary><p>O valor da mensalidade segue a quantidade de clientes cadastrados no sistema, ativos ou arquivados: até 50 clientes, R$ 69,90; de 51 a 100, R$ 99,90; de 101 a 150, R$ 129,90. Acima de 150, fazemos uma proposta sob medida. Usuários são ilimitados e a emissão de NFS-e está inclusa em todas as faixas.</p></details>
+      <details><summary>E se meu escritório passar do limite da faixa?</summary><p>O sistema continua funcionando normalmente. Você recebe um aviso, dentro do sistema, de que passou do limite e qual é a nova faixa, e o novo valor só passa a ser cobrado depois do seu aceite. Se preferir, é possível se manter na faixa atual, ajustando o cadastro para a quantidade dela.</p></details>
       <details><summary>Os dados do meu escritório ficam misturados com os de outros?</summary><p>Não. Cada escritório tem o seu próprio banco de dados, separado dos demais.</p></details>
-      <details><summary>O sistema emite nota fiscal?</summary><p>Sim. O plano completo emite a NFS-e Nacional direto no sistema, com XML e PDF da nota. Para emitir, o escritório precisa estar em um município que use a NFS-e Nacional e ter o certificado digital A1. No plano Essencial você continua controlando as notas emitidas por fora.</p></details>
-      <details><summary>Como funciona a oferta de Black Friday?</summary><p>Quem assinar o sistema completo até 30/11 paga R$ 49,90 por mês nos 3 primeiros meses. Depois disso, o valor passa para R$ 69,90 por mês, automaticamente. A oferta vale uma vez por escritório e não tem fidelidade: você pode cancelar quando quiser.</p></details>
+      <details><summary>O sistema emite nota fiscal?</summary><p>Sim. A emissão da NFS-e Nacional está inclusa em todas as faixas, direto no sistema, com XML e PDF da nota. Para emitir, o escritório precisa estar em um município que use a NFS-e Nacional e ter o certificado digital A1.</p></details>
+      <details><summary>Quando as faixas passam a valer?</summary><p>Para quem assinar a partir de 1º de janeiro de 2027. Quem assinar antes, inclusive em dezembro de 2026, mantém o valor e as condições da própria assinatura. Em dezembro, o sistema completo custa R$ 69,90 por mês.</p></details>
       <details><summary>Posso importar o extrato do banco?</summary><p>Sim. O sistema importa arquivos OFX, que a maioria dos bancos oferece no internet banking.</p></details>
       <details><summary>Como pago a assinatura?</summary><p>Por Pix, boleto ou cartão de crédito, em uma página de pagamento segura do Asaas. Quando o pagamento é confirmado, o sistema libera o acesso sozinho.</p></details>
       <details><summary>Como cancelo?</summary><p>Na tela Assinatura do sistema, em Cancelar assinatura. Seu acesso continua até o fim do período já pago.</p></details>
