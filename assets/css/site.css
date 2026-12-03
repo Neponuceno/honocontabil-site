@@ -307,7 +307,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- sobre a empresa ---------- */
 .sobre { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.sobre-2 { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: stretch; }
+.sobre-mv-card .sobre-mv { margin: 0; border-top: 0; }
+.sobre-mv-card .sobre-mv > div:first-child { padding-top: 0; }
+.sobre-mv-card .sobre-mv > div:last-child { border-bottom: 0; padding-bottom: 0; }
 .sobre-card { background: var(--papel-2); border: 1.5px solid var(--linha); border-radius: 14px; padding: clamp(24px, 3.4vw, 40px); text-align: center; display: flex; flex-direction: column; align-items: center; }
+.sobre-card.sobre-mv-card { text-align: left; align-items: stretch; justify-content: center; }
 .sobre-foto { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--verde); }
 .sobre-card h3 { margin-top: 18px; font-size: 1.4rem; font-weight: 700; }
 .sobre-cargo { margin-top: 6px; font-size: 13px; font-weight: 650; color: var(--verde-esc); background: var(--menta); border-radius: 999px; padding: 3px 12px; }
@@ -325,7 +330,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sobre-nums span { font-size: 14.5px; color: var(--muted); }
 .sobre-legal { margin-top: 24px; font-size: 13.5px; color: var(--muted); }
 @media (max-width: 960px) {
-  .sobre { grid-template-columns: 1fr; }
+  .sobre, .sobre-2 { grid-template-columns: 1fr; }
 }
 /* menu um pouco mais compacto em telas médias, para caber o link Sobre */
 @media (min-width: 961px) and (max-width: 1160px) {
